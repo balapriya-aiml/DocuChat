@@ -1,0 +1,6 @@
+{
+  "name": "DocuChat – Chat With Your Documents",
+  "description": "Upload PDF, DOCX, and TXT documents, index them with Gemini embeddings, and ask grounded questions with source citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
